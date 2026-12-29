@@ -1,0 +1,14 @@
+name: ZenVaults
+version: "${version}"
+main: com.zenstudios.zenvaults.ZenVaultsPlugin
+api-version: "1.21"
+description: Persistent personal inventory vault system for Paper, Purpur, and Folia servers
+authors:
+  - Zen Studios
+dependencies:
+  server:
+    ZenLib:
+      load: BEFORE
+      required: true
+      join-classpath: true
+# folia-supported is intentionally omitted until gameplay features are implemented and verified on Folia.
